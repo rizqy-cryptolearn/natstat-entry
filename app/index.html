@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NusaStat — Indonesia's statistics</title>
+<meta name="description" content="NusaStat: population, economy, prices, employment, regions and society for Indonesia, every figure sourced to BPS Statistics Indonesia or the World Bank.">
+<meta name="theme-color" content="#0d2f4a">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 32 32%22><rect width=%2232%22 height=%2232%22 rx=%226%22 fill=%22%230d2f4a%22/><path d=%22M6 21l5-7 4 4 5-8 6 9%22 fill=%22none%22 stroke=%22%23e9a13b%22 stroke-width=%223%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22/></svg>">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="main.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="wrap bar">
+    <a class="brand" href="#/">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="6"/><path d="M6 21l5-7 4 4 5-8 6 9"/></svg>
+      <span>Nusa<strong>Stat</strong></span>
+      <small>Indonesia</small>
+    </a>
+    <nav id="nav" aria-label="Statistics topics">
+      <a href="#/">Dashboard</a><a href="#/population">Population</a><a href="#/economy">Economy</a><a href="#/prices">Prices &amp; poverty</a><a href="#/employment">Employment</a><a href="#/regions">Regions</a><a href="#/society">Society</a>
+    </nav>
+    <div class="tools">
+      <div class="seg" role="group" aria-label="Number units">
+        <button type="button" data-unit="short" aria-pressed="true">Short</button><button type="button" data-unit="myr" aria-pressed="false">Juta/miliar</button>
+      </div>
+      <button type="button" class="menu" id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="strip">
+  <div class="wrap">
+    <span>Official statistics, republished with sources</span>
+    <span>Population estimate 2024: <strong id="stripPop"></strong></span>
+    <span>Data updated <time datetime="2026-11-27">27 November 2026</time></span>
+  </div>
+</div>
+<main id="main" tabindex="-1"></main>
+<footer>
+  <div class="wrap cols">
+    <div>
+      <p class="fbrand">Nusa<strong>Stat</strong></p>
+      <p>Every figure on NusaStat is a published value of BPS Statistics Indonesia or the World Bank, with its source and year printed beside it. Where a series has no published figure for a year, the most recent published value is shown and named. Real GDP levels after 2019 are the 2019 level carried forward by the published growth rates, which is how the national accounts derive them.</p>
+    </div>
+    <div>
+      <p class="fh">Sources</p>
+      <p><a href="https://www.bps.go.id" target="_blank" rel="noopener noreferrer">BPS Statistics Indonesia</a><br><a href="https://data.worldbank.org/country/indonesia" target="_blank" rel="noopener noreferrer">World Bank Open Data</a></p>
+    </div>
+    <div>
+      <p class="fh">This site</p>
+      <p>Seven pages, hash routes, no tracking tokens.<br>Brought to you by <a href="https://make.fun/?ref=fptd0hj1" target="_blank" rel="noopener noreferrer">make.fun</a>.</p>
+    </div>
+  </div>
+  <p class="legal wrap">NusaStat is an independent republication. BPS and the World Bank have not endorsed it; their own portals remain the authority.</p>
+</footer>
+</body>
+</html>
